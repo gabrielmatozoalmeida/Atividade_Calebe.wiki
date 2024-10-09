@@ -7,8 +7,19 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 
 # 1.3 Especificação dos Casos de Uso
 
-
 # 1.3.1 CSU01 – Inserir dinheiro
+Identificador: CSU01
+Nome: Inserir dinheiro
+Atores: Cliente
+Sumario: Uma quantia de dinheiro é inserida na máquina. É importante
+ressaltar que essa quantia sempre é representada por uma única
+nota de papel-moeda
+Complexidade: Médio
+Regras de negocio: N/D
+Pré condições: N/D
+Pós condição: O valor inserido é adicionado ao saldo total disponível.
+Pontos de inclusão: N/D
+Pontos de Extensão: N/D
 
 # 1.3.2 CSU02 – Solicitar bilhete
 
