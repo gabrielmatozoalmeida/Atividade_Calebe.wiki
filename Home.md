@@ -80,22 +80,20 @@ As estações de trem frequentemente fornecem máquinas de vender bilhetes que i
 
 ### 2.1 Diagrama de Classes Principal
 
-* Diagrama das classes principais do sistema.
+![Classes Principal](https://github.com/gabrielmatozoalmeida/Atividade_Calebe/blob/main/Imagem/Diagrama%20de%20Classes%20Principal.png)
 
 ### 2.2 Diagrama de Classes de Interação
 
-* Diagrama das interações entre classes.
+![Classes de interação](https://github.com/gabrielmatozoalmeida/Atividade_Calebe/blob/main/Imagem/Diagrama%20de%20Classes%20de%20intera%C3%A7%C3%A3o.png)
 
 ### 2.3 Diagrama de Sequência – Inserir Dinheiro
 
-* Diagrama que detalha o fluxo de inserção de dinheiro.
+![Inserir Dinheiro](https://github.com/gabrielmatozoalmeida/Atividade_Calebe/blob/main/Imagem/Diagrama%20de%20Sequ%C3%AAncia%20%E2%80%93%20Inserir%20dinheiro.png)
 
 ### 2.4 Diagrama de Sequência – Solicitar Bilhete
 
-* Diagrama que detalha o fluxo de solicitação de bilhete.
+![Solicitar Bilhete](https://github.com/gabrielmatozoalmeida/Atividade_Calebe/blob/main/Imagem/Diagrama%20de%20Sequ%C3%AAncia%20%E2%80%93%20Solicitar%20bilhete.png)
 
 ### 2.5 Diagrama de Sequência – Solicitar Troco
 
-* Diagrama que detalha o fluxo de solicitação de troco.
-
-> Os diagramas acima representam apenas os fluxos principais dos casos de uso.
+![Solicitar Troco](https://github.com/gabrielmatozoalmeida/Atividade_Calebe/blob/main/Imagem/Diagrama%20de%20Sequ%C3%AAncia%20%E2%80%93%20Solicitar%20troco.png).
