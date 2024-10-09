@@ -1,50 +1,101 @@
 ## Introdução
-As estações de trem freqüentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
+As estações de trem frequentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação.
 
-# 1.1 Catálogo dos Atores
+## 1. Requisitos
 
-# 1.2 Diagrama dos Casos de Uso
+As estações de trem frequentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando o cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletaram durante toda sua operação.
 
-# 1.3 Especificação dos Casos de Uso
+### 1.1 Catálogo dos Atores
 
-# 1.3.1 CSU01 – Inserir dinheiro
-Identificador: CSU01
+| Ator   | Descrição                        |
+|--------|----------------------------------|
+| Cliente| Usuário da máquina de bilhetes.  |
 
-Nome: Inserir dinheiro
+### 1.2 Diagrama dos Casos de Uso
 
-Atores: Cliente
+* Diagrama ilustrando os casos de uso principais, como inserir dinheiro, solicitar bilhete e solicitar troco.
 
-Sumario: Uma quantia de dinheiro é inserida na máquina. É importante
-ressaltar que essa quantia sempre é representada por uma única
-nota de papel-moeda
+### 1.3 Especificação dos Casos de Uso
 
-Complexidade: Médio
+#### CSU01 – Inserir Dinheiro
 
-Regras de negocio: N/D
+- **Identificador:** CSU01
+- **Nome:** Inserir dinheiro
+- **Ator:** Cliente
+- **Sumário:** Uma quantia de dinheiro é inserida na máquina, sempre representada por uma única nota de papel-moeda.
+- **Complexidade:** Médio
+- **Pré-condições:** N/D
+- **Pós-condição:** O valor inserido é adicionado ao saldo total disponível.
 
-Pré condições: N/D
+##### Fluxo Principal
 
-Pós condição: O valor inserido é adicionado ao saldo total disponível.
+1. O Cliente insere uma nota de papel-moeda.
+2. O Sistema informa para o Cliente aguardar.
+3. O Sistema valida a nota.
+4. O Sistema adiciona o valor ao saldo.
+5. O Sistema informa que a nota foi aceita.
+6. O Sistema informa o saldo atual. Caso de uso encerrado.
 
-Pontos de inclusão: N/D
+##### Fluxo de Exceção 1: Nota inválida
 
-Pontos de Extensão: N/D
+1. O Sistema devolve a nota.
+2. O Sistema informa que a nota é inválida até que o Cliente a retire.
+3. O Cliente retira a nota.
 
-# 1.3.2 CSU02 – Solicitar bilhete
+#### CSU02 – Solicitar Bilhete
 
-# 1.3.2 CSU03 – Solicitar troco
+- **Identificador:** CSU02
+- **Nome:** Solicitar bilhete
+- **Ator:** Cliente
+- **Sumário:** Um único bilhete de transporte é impresso.
+- **Complexidade:** Fácil
+- **Pós-condição:** Um bilhete é impresso e o valor é debitado do saldo.
 
-## 2 Projeto Orientado a Objetos
+##### Fluxo Principal
 
-# 2.1 Diagrama de Classes Principal
+1. O Cliente solicita o bilhete.
+2. O Sistema verifica o saldo e emite o bilhete.
+3. O Sistema informa o saldo atual. Caso de uso encerrado.
 
-# 2.2 Diagrama de Classes de interação
+##### Fluxo de Exceção 1: Saldo insuficiente
 
-# 2.3 Diagrama de Sequência – Inserir dinheiro
+1. O Sistema informa saldo insuficiente.
 
-# 2.4 Diagrama de Sequência – Solicitar bilhete
+#### CSU03 – Solicitar Troco
 
-2.5 Diagrama de Sequência – Solicitar troco
+- **Identificador:** CSU03
+- **Nome:** Solicitar troco
+- **Ator:** Cliente
+- **Sumário:** O troco é devolvido em notas de papel-moeda.
+- **Complexidade:** Fácil
+- **Pós-condição:** O valor em troco é devolvido e o saldo é zerado.
 
+##### Fluxo Principal
 
+1. O Cliente solicita o troco.
+2. O Sistema devolve o saldo restante em notas.
+3. O Sistema zera o saldo disponível.
 
+## 2. Projeto Orientado a Objetos
+
+### 2.1 Diagrama de Classes Principal
+
+* Diagrama das classes principais do sistema.
+
+### 2.2 Diagrama de Classes de Interação
+
+* Diagrama das interações entre classes.
+
+### 2.3 Diagrama de Sequência – Inserir Dinheiro
+
+* Diagrama que detalha o fluxo de inserção de dinheiro.
+
+### 2.4 Diagrama de Sequência – Solicitar Bilhete
+
+* Diagrama que detalha o fluxo de solicitação de bilhete.
+
+### 2.5 Diagrama de Sequência – Solicitar Troco
+
+* Diagrama que detalha o fluxo de solicitação de troco.
+
+> Os diagramas acima representam apenas os fluxos principais dos casos de uso.
